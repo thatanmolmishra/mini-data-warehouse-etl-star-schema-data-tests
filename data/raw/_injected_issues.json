@@ -1,0 +1,16 @@
+{
+  "customer_city_changes": 108,
+  "customer_exact_duplicates": 19,
+  "customer_null_keys": 4,
+  "customer_rows_total": 1331,
+  "late_arriving_rows": 600,
+  "order_corrected_resends": 140,
+  "order_exact_duplicates": 276,
+  "order_negative_quantity": 58,
+  "order_null_customer": 66,
+  "order_null_product": 37,
+  "order_rows_total": 14703,
+  "order_unknown_product": 34,
+  "order_whitespace_quantity": 77,
+  "product_price_changes": 21
+}

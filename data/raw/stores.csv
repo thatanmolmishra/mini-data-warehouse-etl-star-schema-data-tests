@@ -1,0 +1,11 @@
+store_id,store_name,city,region,format,opened_date,updated_at
+S01,Connaught Place,Delhi,North,High Street,2018-10-18,2025-12-01 09:00:00
+S02,Phoenix Mall,Mumbai,West,Mall,03/03/2020,2025-12-01 09:00:00
+S03,Indiranagar,Bengaluru,South,High Street,2022-10-14,2025-12-01 09:00:00
+S04,Banjara Hills,Hyderabad,South,High Street,26/03/2018,2025-12-01 09:00:00
+S05,Express Avenue,Chennai,South,Mall,2021-06-13,2025-12-01 09:00:00
+S06,Park Street,Kolkata,East,High Street,23/11/2019,2025-12-01 09:00:00
+S07,Elante Mall,Chandigarh,North,Mall,02/05/2022,2025-12-01 09:00:00
+S08,FC Road,Pune,West,High Street,2023-10-06,2025-12-01 09:00:00
+S09,World Trade Park,Jaipur,North,Mall,2021/02/21,2025-12-01 09:00:00
+S10,Online Store,Online,Online,Online,2022-05-09,2025-12-01 09:00:00

@@ -1,0 +1,142 @@
+product_id,product_name,category,brand,list_price,updated_at
+P001,UrbanLeaf Body Lotion,Beauty,UrbanLeaf,199.00,2025-12-01 09:00:00
+P002,Zestro Formal Shirt,Fashion,Zestro,3269.00,2025-12-01 09:00:00
+P003,BlueOak Fountain Pen,Books & Stationery,BlueOak,₹189.00,2025-12-01 09:00:00
+P003,BlueOak Fountain Pen,Books & Stationery,BlueOak,207.00,2026-08-16 19:15:58
+P004,Kriti Body Lotion,Beauty,Kriti,759.00,2025-12-01 09:00:00
+P004,Kriti Body Lotion,Beauty,Kriti,810.00,2026-04-12 07:56:49
+P005,BlueOak Sunscreen SPF50,Beauty,BlueOak,549.00,2025-12-01 09:00:00
+P006,Sahyog Sunscreen SPF50,Beauty,Sahyog,299.00,2025-12-01 09:00:00
+P007,Monsoon Sketch Book,Books & Stationery,Monsoon,169.00,2025-12-01 09:00:00
+P008,Sahyog USB-C Charger,Electronics,Sahyog,2169.00,2025-12-01 09:00:00
+P009,UrbanLeaf Steel Bottle,Home & Kitchen,UrbanLeaf,259.00,2025-12-01 09:00:00
+P010,Tarang Wireless Earbuds,Electronics,Tarang,1869.00,2025-12-01 09:00:00
+P011,KRITI DINNER SET,Home & Kitchen,Kriti,"₹1,319.00",2025-12-01 09:00:00
+P012,BlueOak Storage Jar Set,Home & Kitchen,BlueOak,2749.00,2025-12-01 09:00:00
+P013,ZESTRO STORAGE JAR SET,Home & Kitchen,Zestro,819.00,2025-12-01 09:00:00
+P014,Zestro Non-stick Pan,Home & Kitchen,Zestro,₹429.00,2025-12-01 09:00:00
+P015,Monsoon Bluetooth Speaker,Electronics,Monsoon,3339.00,2025-12-01 09:00:00
+P016,  Monsoon Running Shoes ,Fashion,Monsoon,489.00,2025-12-01 09:00:00
+P017,UrbanLeaf Face Serum,Beauty,UrbanLeaf,189.00,2025-12-01 09:00:00
+P018,  Sahyog Saree ,Fashion,Sahyog,959.00,2025-12-01 09:00:00
+P019,Monsoon Denim Jacket,Fashion,Monsoon,489.00,2025-12-01 09:00:00
+P020,Monsoon Denim Jacket,Fashion,Monsoon,1319.00,2025-12-01 09:00:00
+P021,Nexa Steel Bottle,Home & Kitchen,Nexa,2209.00,2025-12-01 09:00:00
+P021,Nexa Steel Bottle,Home & Kitchen,Nexa,2359.00,2026-10-17 08:01:15
+P022,Zestro Storage Jar Set,Home & Kitchen,Zestro,"₹1,419.00",2025-12-01 09:00:00
+P023,UrbanLeaf Notebook Pack,Books & Stationery,UrbanLeaf,109.00,2025-12-01 09:00:00
+P024,UrbanLeaf Sneakers,Fashion,UrbanLeaf,889.00,2025-12-01 09:00:00
+P025,Tarang Novel,Books & Stationery,Tarang,139.00,2025-12-01 09:00:00
+P026,Monsoon Keyboard,Electronics,Monsoon,3599.00,2025-12-01 09:00:00
+P027,MONSOON SMART WATCH,Electronics,Monsoon,2859.00,2025-12-01 09:00:00
+P028,tarang non-stick pan ,Home & Kitchen,Tarang,2959.00,2025-12-01 09:00:00
+P029,UrbanLeaf Body Lotion,Beauty,UrbanLeaf,589.00,2025-12-01 09:00:00
+P030,BlueOak Novel,Books & Stationery,BlueOak,₹839.00,2025-12-01 09:00:00
+P031,UrbanLeaf Mixer Jar,Home & Kitchen,UrbanLeaf,1489.00,2025-12-01 09:00:00
+P032,Monsoon USB-C Charger,Electronics,Monsoon,849.00,2025-12-01 09:00:00
+P032,Monsoon USB-C Charger,Electronics,Monsoon,961.00,2026-06-05 08:06:13
+P033,BlueOak Wireless Earbuds,Electronics,BlueOak,1099.00,2025-12-01 09:00:00
+P034,BlueOak Cotton Kurta,Fashion,BlueOak,4129.00,2025-12-01 09:00:00
+P034,BlueOak Cotton Kurta,Fashion,BlueOak,4149.00,2026-08-28 08:23:08
+P035,Tarang Power Bank 20000mAh,Electronics,Tarang,2409.00,2025-12-01 09:00:00
+P036,Zestro Notebook Pack,Books & Stationery,Zestro,99.00,2025-12-01 09:00:00
+P037,Sahyog Mixer Jar,Home & Kitchen,Sahyog,1239.00,2025-12-01 09:00:00
+P038,Nexa Novel,Books & Stationery,Nexa,249.00,2025-12-01 09:00:00
+P039,urbanleaf mixer jar ,Home & Kitchen,UrbanLeaf,"₹1,789.00",2025-12-01 09:00:00
+P040,UrbanLeaf Sketch Book,Books & Stationery,UrbanLeaf,₹139.00,2025-12-01 09:00:00
+P041,urbanleaf saree ,Fashion,UrbanLeaf,₹819.00,2025-12-01 09:00:00
+P041,UrbanLeaf Saree,Fashion,UrbanLeaf,773.00,2026-03-16 20:07:36
+P042,Sahyog USB-C Charger,Electronics,Sahyog,2379.00,2025-12-01 09:00:00
+P043,Tarang Lipstick,Beauty,Tarang,1059.00,2025-12-01 09:00:00
+P044,  Tarang Smart Watch ,Electronics,Tarang,2259.00,2025-12-01 09:00:00
+P045,Nexa Notebook Pack,Books & Stationery,Nexa,₹619.00,2025-12-01 09:00:00
+P046,UrbanLeaf Keyboard,Electronics,UrbanLeaf,5409.00,2025-12-01 09:00:00
+P047,Monsoon Body Lotion,Beauty,Monsoon,199.00,2025-12-01 09:00:00
+P048,Zestro Saree,Fashion,Zestro,"₹1,059.00",2025-12-01 09:00:00
+P049,BlueOak Smart Watch,Electronics,BlueOak,919.00,2025-12-01 09:00:00
+P050,UrbanLeaf Non-stick Pan,Home & Kitchen,UrbanLeaf,1519.00,2025-12-01 09:00:00
+P051,Kriti Shampoo,Beauty,Kriti,509.00,2025-12-01 09:00:00
+P052,Nexa Fountain Pen,Books & Stationery,Nexa,399.00,2025-12-01 09:00:00
+P053,MONSOON SNEAKERS,Fashion,Monsoon,559.00,2025-12-01 09:00:00
+P053,Monsoon Sneakers,Fashion,Monsoon,634.00,2026-07-28 18:17:53
+P054,UrbanLeaf USB-C Charger,Electronics,UrbanLeaf,6279.00,2025-12-01 09:00:00
+P055,TARANG SKETCH BOOK,Books & Stationery,Tarang,169.00,2025-12-01 09:00:00
+P056,Nexa Saree,Fashion,Nexa,1659.00,2025-12-01 09:00:00
+P057,Monsoon Fountain Pen,Books & Stationery,Monsoon,₹289.00,2025-12-01 09:00:00
+P057,Monsoon Fountain Pen,Books & Stationery,Monsoon,266.00,2026-07-23 14:17:57
+P058,Tarang Body Lotion,Beauty,Tarang,389.00,2025-12-01 09:00:00
+P059,Monsoon Sketch Book,Books & Stationery,Monsoon,₹179.00,2025-12-01 09:00:00
+P059,Monsoon Sketch Book,Books & Stationery,Monsoon,203.00,2026-05-16 15:26:06
+P060,UrbanLeaf Formal Shirt,Fashion,UrbanLeaf,1049.00,2025-12-01 09:00:00
+P061,BlueOak Lipstick,Beauty,BlueOak,359.00,2025-12-01 09:00:00
+P061,BlueOak Lipstick,Beauty,BlueOak,399.00,2026-11-13 20:55:29
+P062,BlueOak Lipstick,Beauty,BlueOak,₹199.00,2025-12-01 09:00:00
+P063,Monsoon Shampoo,Beauty,Monsoon,289.00,2025-12-01 09:00:00
+P064,Sahyog Cotton Kurta,Fashion,Sahyog,2879.00,2025-12-01 09:00:00
+P065,Monsoon Lipstick,Beauty,Monsoon,189.00,2025-12-01 09:00:00
+P065,Monsoon Lipstick,Beauty,Monsoon,212.00,2026-11-16 20:40:42
+P066,BlueOak Wireless Earbuds,Electronics,BlueOak,₹939.00,2025-12-01 09:00:00
+P067,  Zestro Steel Bottle ,Home & Kitchen,Zestro,269.00,2025-12-01 09:00:00
+P068,  Kriti Keyboard ,Electronics,Kriti,939.00,2025-12-01 09:00:00
+P069,  Monsoon USB-C Charger ,Electronics,Monsoon,3149.00,2025-12-01 09:00:00
+P069,Monsoon USB-C Charger,Electronics,Monsoon,3231.00,2026-10-01 15:10:38
+P070,Nexa Shampoo,Beauty,Nexa,639.00,2025-12-01 09:00:00
+P071,Kriti Bluetooth Speaker,Electronics,Kriti,"₹3,249.00",2025-12-01 09:00:00
+P072,UrbanLeaf Planner 2027,Books & Stationery,UrbanLeaf,₹109.00,2025-12-01 09:00:00
+P072,UrbanLeaf Planner 2027,Books & Stationery,UrbanLeaf,125.00,2026-09-11 09:07:12
+P073,BlueOak Denim Jacket,Fashion,BlueOak,"₹2,899.00",2025-12-01 09:00:00
+P074,BlueOak Lipstick,Beauty,BlueOak,299.00,2025-12-01 09:00:00
+P075,UrbanLeaf USB-C Charger,Electronics,UrbanLeaf,"₹1,909.00",2025-12-01 09:00:00
+P075,UrbanLeaf USB-C Charger,Electronics,UrbanLeaf,1851.00,2026-05-28 07:35:16
+P076,Monsoon Dinner Set,Home & Kitchen,Monsoon,769.00,2025-12-01 09:00:00
+P077,  UrbanLeaf Novel ,Books & Stationery,UrbanLeaf,359.00,2025-12-01 09:00:00
+P078,Nexa Dinner Set,Home & Kitchen,Nexa,449.00,2025-12-01 09:00:00
+P079,Zestro Denim Jacket,Fashion,Zestro,889.00,2025-12-01 09:00:00
+P080,Tarang Lipstick,Beauty,Tarang,339.00,2025-12-01 09:00:00
+P081,Sahyog Fountain Pen,Books & Stationery,Sahyog,309.00,2025-12-01 09:00:00
+P082,Nexa Sunscreen SPF50,Beauty,Nexa,₹189.00,2025-12-01 09:00:00
+P083,Kriti Formal Shirt,Fashion,Kriti,₹619.00,2025-12-01 09:00:00
+P084,BlueOak Pressure Cooker 5L,Home & Kitchen,BlueOak,2389.00,2025-12-01 09:00:00
+P084,BlueOak Pressure Cooker 5L,Home & Kitchen,BlueOak,2723.00,2026-06-27 12:12:13
+P085,Tarang Smart Watch,Electronics,Tarang,3829.00,2025-12-01 09:00:00
+P086,Kriti Steel Bottle,Home & Kitchen,Kriti,1349.00,2025-12-01 09:00:00
+P087,UrbanLeaf Shampoo,Beauty,UrbanLeaf,1029.00,2025-12-01 09:00:00
+P088,Sahyog Exam Guide,Books & Stationery,Sahyog,₹139.00,2025-12-01 09:00:00
+P089,BlueOak Keyboard,Electronics,BlueOak,1719.00,2025-12-01 09:00:00
+P089,BlueOak Keyboard,Electronics,BlueOak,1647.00,2026-03-15 09:16:24
+P090,Tarang Dinner Set,Home & Kitchen,Tarang,₹909.00,2025-12-01 09:00:00
+P091,Monsoon Novel,Books & Stationery,Monsoon,399.00,2025-12-01 09:00:00
+P091,Monsoon Novel,Books & Stationery,Monsoon,396.00,2026-08-07 18:38:32
+P092,Tarang Sneakers,Fashion,Tarang,939.00,2025-12-01 09:00:00
+P093,Sahyog Non-stick Pan,Home & Kitchen,Sahyog,2759.00,2025-12-01 09:00:00
+P094,Sahyog Cotton Kurta,Fashion,Sahyog,1529.00,2025-12-01 09:00:00
+P095,  UrbanLeaf Non-stick Pan ,Home & Kitchen,UrbanLeaf,609.00,2025-12-01 09:00:00
+P096,  UrbanLeaf Bluetooth Speaker ,Electronics,UrbanLeaf,1119.00,2025-12-01 09:00:00
+P097,Zestro Formal Shirt,Fashion,Zestro,4769.00,2025-12-01 09:00:00
+P098,Kriti Shampoo,Beauty,Kriti,789.00,2025-12-01 09:00:00
+P098,Kriti Shampoo,Beauty,Kriti,797.00,2026-06-27 18:27:03
+P099,Sahyog Hair Oil,Beauty,Sahyog,669.00,2025-12-01 09:00:00
+P100,zestro exam guide ,Books & Stationery,Zestro,₹519.00,2025-12-01 09:00:00
+P101,BlueOak Planner 2027,Books & Stationery,BlueOak,869.00,2025-12-01 09:00:00
+P102,UrbanLeaf Saree,Fashion,UrbanLeaf,489.00,2025-12-01 09:00:00
+P103,nexa mixer jar ,Home & Kitchen,Nexa,669.00,2025-12-01 09:00:00
+P104,Nexa Keyboard,Electronics,Nexa,3849.00,2025-12-01 09:00:00
+P104,Nexa Keyboard,Electronics,Nexa,4063.00,2026-10-21 09:59:13
+P105,Monsoon Mixer Jar,Home & Kitchen,Monsoon,₹249.00,2025-12-01 09:00:00
+P106,Sahyog Formal Shirt,Fashion,Sahyog,3839.00,2025-12-01 09:00:00
+P107,Monsoon Body Lotion,Beauty,Monsoon,299.00,2025-12-01 09:00:00
+P108,Zestro Cotton Kurta,Fashion,Zestro,639.00,2025-12-01 09:00:00
+P109,Tarang Formal Shirt,Fashion,Tarang,839.00,2025-12-01 09:00:00
+P110,Zestro Saree,Fashion,Zestro,2349.00,2025-12-01 09:00:00
+P111,UrbanLeaf Steel Bottle,Home & Kitchen,UrbanLeaf,₹649.00,2025-12-01 09:00:00
+P112,Tarang Smart Watch,Electronics,Tarang,2669.00,2025-12-01 09:00:00
+P113,Sahyog Running Shoes,Fashion,Sahyog,819.00,2025-12-01 09:00:00
+P114,Tarang Sketch Book,Books & Stationery,Tarang,319.00,2025-12-01 09:00:00
+P115,UrbanLeaf Fountain Pen,Books & Stationery,UrbanLeaf,199.00,2025-12-01 09:00:00
+P116,Sahyog USB-C Charger,Electronics,Sahyog,4039.00,2025-12-01 09:00:00
+P117,Zestro Formal Shirt,Fashion,Zestro,"₹3,129.00",2025-12-01 09:00:00
+P118,BlueOak Novel,Books & Stationery,BlueOak,119.00,2025-12-01 09:00:00
+P119,  Nexa USB-C Charger ,Electronics,Nexa,6289.00,2025-12-01 09:00:00
+P119,Nexa USB-C Charger,Electronics,Nexa,6376.00,2026-03-01 10:29:07
+P120,nexa cotton kurta ,Fashion,Nexa,879.00,2025-12-01 09:00:00
+P120,Nexa Cotton Kurta,Fashion,Nexa,837.00,2026-10-18 17:52:09
